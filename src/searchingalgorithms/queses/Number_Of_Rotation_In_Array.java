@@ -1,0 +1,34 @@
+package searchingalgorithms.queses;
+
+public class Number_Of_Rotation_In_Array {
+
+    static int numberOfRotationInArray(int[] arr){
+        int l = 0, h = arr.length-1, min = Integer.MAX_VALUE, minidx = -1;
+        while(l <= h){
+            int mid = (l + h) / 2;
+            // if search space is already sorted
+            // then arr[l] is smaller in that search space;;;
+            if (arr[l] <= arr[h]) {
+                if(arr[l] <= min) return l;
+            }
+            // condition for duplicate elements;
+            if (arr[l] == arr[mid] && arr[mid] == arr[h]) {
+                l++; h--;
+                continue;
+            }
+            if(arr[l] <= arr[mid]){
+                if(arr[l] <= min) minidx = l;
+                l = mid + 1;
+            } else {
+                if(arr[mid] <= min) minidx = mid;
+                h = mid - 1;
+            }
+        }
+        return minidx;
+    }
+
+    public static void main(String[] args) {
+        int[] rttdArr = {7, 8, 9, 1, 2, 3, 4, 5, 6};
+        System.out.println(numberOfRotationInArray(rttdArr));
+    }
+}
