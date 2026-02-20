@@ -59,7 +59,7 @@ public class BinaryTree {
         root.right = new Node(3);
         root.left = new Node(1);
 
-        root = build123a();
+//        root = build123a();
 
         // Traversal calls
         List<Integer> list = inorderTraversal(root);

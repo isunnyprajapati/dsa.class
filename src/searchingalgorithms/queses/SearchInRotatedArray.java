@@ -1,0 +1,32 @@
+package searchingalgorithms.queses;
+
+public class SearchInRotatedArray {
+
+    static int searchInRotatedArray(int[] arr, int target){
+        int l = 0, h = arr.length-1, idx = -1;
+        while(l <= h){
+            int mid = (l + h) / 2;
+            if(arr[mid] == target) return mid;
+            if(arr[l] <= arr[mid]) {
+                if(arr[l] <= target && target <= arr[mid]) {
+                    h = mid - 1;
+                } else {
+                    l = mid + 1;
+                }
+            } else {
+                if(arr[mid] <= target && target <= arr[h]){
+                    l = mid + 1;
+                } else {
+                    h = mid - 1;
+                }
+            }
+        }
+        return idx;
+    }
+
+
+    public static void main(String[] args) {
+        int[] rttdArr = {7, 8, 9, 1, 2, 3, 4, 5, 6};
+        System.out.println(searchInRotatedArray(rttdArr,9));
+    }
+}
