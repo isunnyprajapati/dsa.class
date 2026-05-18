@@ -1,4 +1,4 @@
-package QsPractice;
+package loops;
 
 import java.util.*;
 
@@ -21,7 +21,7 @@ public class HollowPattern {
         // Outer Loop
         for (int i = 1; i <= r; i++) {
 
-            //Inner Loop
+            // Inner Loop
             for (int j = 1; j <= c; j++) {
                 if (i == 1 || i == r || j == 1 || j == c) {
                     System.out.print("*  ");
@@ -33,5 +33,6 @@ public class HollowPattern {
 
             System.out.println();
         }
+        sc.close();
     }
 }

@@ -1,5 +1,7 @@
 package _2Darrays;
+
 import java.util.*;
+
 /*
 
    // This question can be solved by 2 methods;
@@ -17,7 +19,7 @@ public class RotatingAMatrix {
         int c = sc.nextInt();
         int[][] arr = new int[r][c];
 
-        //input of Matrix;
+        // input of Matrix;
         System.out.println("Enter the elements of matrix;");
         for (int i = 0; i < r; i++) {
             for (int j = 0; j < c; j++) {
@@ -27,20 +29,21 @@ public class RotatingAMatrix {
         }
         // for rotation;
         int[][] ans = new int[r][c];
-        for (int i = 0, j = c-1 ; i < r && j >=0; i++,j--) {
-                for (int  k = 0; k <c; k++) {
-//                    int temp = 0;
-//                    temp = arr[i][k];
-                     ans[k][j] = arr[i][k];
-//                    arr[k][j] = ans[i][k];
-                }
+        for (int i = 0, j = c - 1; i < r && j >= 0; i++, j--) {
+            for (int k = 0; k < c; k++) {
+                // int temp = 0;
+                // temp = arr[i][k];
+                ans[k][j] = arr[i][k];
+                // arr[k][j] = ans[i][k];
             }
-        //printing array;
-        for(int i=0; i<r; i++){
-            for(int j = 0; j<c; j++){
-                System.out.print(ans[i][j]+" ");
+        }
+        // printing array;
+        for (int i = 0; i < r; i++) {
+            for (int j = 0; j < c; j++) {
+                System.out.print(ans[i][j] + " ");
             }
             System.out.println();
         }
+        sc.close();
     }
 }

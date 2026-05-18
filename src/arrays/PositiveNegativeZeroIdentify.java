@@ -2,11 +2,13 @@
 //   should display the count of positive, negative and zeros entered.
 
 package arrays;
+
 import java.util.*;
 
 public class PositiveNegativeZeroIdentify {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+        try (Scanner sc = new Scanner(System.in)) {
+        }
         int n;
 
     }

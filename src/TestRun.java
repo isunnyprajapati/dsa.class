@@ -7,36 +7,15 @@ import java.util.Stack;
 public class TestRun {
 
     public static void main(String[] args) {
-        // tree creation
-        TreeNode root = new TreeNode(1, new TreeNode(), new TreeNode());
-        TreeNode left1 = root.left;
-        left1.data = 2;
-        left1.left = new TreeNode(4);
-        left1.right = new TreeNode(5);
-        TreeNode right1 = root.right;
-        right1.data = 3;
-        right1.left = new TreeNode(6);
-        right1.right = new TreeNode(7);
-        // iterativePreorder call
-        List<Integer> list = iterativePostorder(root);
-        System.out.println(list);
-
+        int[] arr1 = {2,5,4,1,6};
+        int[] arr2 = {12,5,4,56,7};
+//        merge(arr1, arr2);
+        for (int i  = 0; i < arr1.length; i++) {
+            System.out.print(arr1[i] + " ");
+        }
     }
 
-    // iterative preorder
-    static List<Integer> iterativePostorder(TreeNode root) {
-        List<Integer> list = new ArrayList<>();
-        if (root == null) return list;
-        Stack<TreeNode> st1 = new Stack<>();
-        Stack<TreeNode> st2 = new Stack<>();
-        TreeNode temp;
-        st1.push(root);
-        while (!st1.isEmpty()) {
-
-        }
-        while (!st2.isEmpty()) {
-            list.add(st2.pop().data);
-        }
-        return list;
+    static void merge(int[] arr1, int[] arr2) {
+        int left = 0;
     }
 }

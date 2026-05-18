@@ -11,11 +11,13 @@ public class BinaryTree {
         Node left;
         Node right;
         int data;
+
         Node() {
             left = null;
             right = null;
             data = Integer.MIN_VALUE;
         }
+
         Node(int newData) {
             left = null;
             right = null;
@@ -34,10 +36,14 @@ public class BinaryTree {
     }
 
     private boolean lookUp(Node node, int data) {
-        if (node == null) return (false);
-        if (data == node.data) return (true);
-        else if (data < node.data) return (lookUp(node.left, data));
-        else return (lookUp(node.right, data));
+        if (node == null)
+            return (false);
+        if (data == node.data)
+            return (true);
+        else if (data < node.data)
+            return (lookUp(node.left, data));
+        else
+            return (lookUp(node.right, data));
     }
 
     public void insert(int data) {
@@ -45,21 +51,23 @@ public class BinaryTree {
     }
 
     private Node insert(Node node, int data) {
-        if (node == null) return new Node(data);
+        if (node == null)
+            return new Node(data);
         else {
-            if (data < node.data) node.left = insert(node.left, data);
-            else node.right = insert(node.right, data);
+            if (data < node.data)
+                node.left = insert(node.left, data);
+            else
+                node.right = insert(node.right, data);
         }
         return node;
     }
-
 
     public static void main(String[] args) {
         BinaryTree.Node root = new Node();
         root.right = new Node(3);
         root.left = new Node(1);
 
-//        root = build123a();
+        // root = build123a();
 
         // Traversal calls
         List<Integer> list = inorderTraversal(root);
@@ -67,7 +75,6 @@ public class BinaryTree {
     }
 
     // size()
-
 
     // build123()
     public Node build123a() {
@@ -79,7 +86,8 @@ public class BinaryTree {
 
     // inorder Traversal
     static List<Integer> inorderTraversal(BinaryTree.Node root) {
-        if (root == null) return new ArrayList<>();
+        if (root == null)
+            return new ArrayList<>();
         List<Integer> list = new ArrayList<>();
         list.addAll(inorderTraversal(root.left));
         list.add(root.data);

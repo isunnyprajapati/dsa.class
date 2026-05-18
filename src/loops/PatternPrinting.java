@@ -1,4 +1,4 @@
-package QsPractice;
+package loops;
 
 public class PatternPrinting {
     public static void main(String[] args) {

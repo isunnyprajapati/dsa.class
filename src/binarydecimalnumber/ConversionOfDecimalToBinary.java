@@ -1,7 +1,7 @@
 package binarydecimalnumber;
+
 import java.util.*;
 import static java.lang.Math.pow;
-
 
 public class ConversionOfDecimalToBinary {
     public static void main(String[] args) {
@@ -10,12 +10,13 @@ public class ConversionOfDecimalToBinary {
         int decimal = sc.nextInt();
         double ans = 0;
         int i = 0;
-        while(decimal > 0){
-            int n = decimal%2;
-            ans += n * pow(10,i);
+        while (decimal > 0) {
+            int n = decimal % 2;
+            ans += n * pow(10, i);
             i++;
-            decimal = decimal/2;
+            decimal = decimal / 2;
         }
         System.out.println("Binary value is " + ans);
+        sc.close();
     }
 }

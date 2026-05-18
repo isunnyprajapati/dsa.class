@@ -1,10 +1,11 @@
 package functions;
+
 import java.util.*;
 
 public class Function {
 
-    public static void printMyName(String name){
-        System.out.println("Here is your output : "+name);
+    public static void printMyName(String name) {
+        System.out.println("Here is your output : " + name);
         return;
     }
 
@@ -12,6 +13,7 @@ public class Function {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter your input word : ");
         String name = sc.nextLine();
-          printMyName(name);
+        printMyName(name);
+        sc.close();
     }
 }

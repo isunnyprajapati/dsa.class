@@ -1,4 +1,5 @@
 package loops;
+
 import java.util.*;
 /*
    4 4 4 4 4 4 4   4 => 1st row, last row, 1st colm, last colm
@@ -12,11 +13,12 @@ import java.util.*;
 
 public class NumberPyramidUpwardView {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int n;
-        System.out.println("Enter a number ");
-        n = sc.nextInt();
-        int row = 2 * n - 1;
+        try (Scanner sc = new Scanner(System.in)) {
+            int n;
+            System.out.println("Enter a number ");
+            n = sc.nextInt();
+            int row = 2 * n - 1;
+        }
 
     }
 }

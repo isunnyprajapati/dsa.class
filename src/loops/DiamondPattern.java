@@ -1,4 +1,4 @@
-package QsPractice;
+package loops;
 import java.util.*;
 
 public class DiamondPattern {
@@ -26,5 +26,6 @@ public class DiamondPattern {
             }
             System.out.println();
         }
+        sc.close();
     }
 }

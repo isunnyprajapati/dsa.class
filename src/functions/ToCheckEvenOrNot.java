@@ -1,13 +1,14 @@
 package functions;
+
 import java.util.*;
 
 public class ToCheckEvenOrNot {
 
-    public static void checkEven(int n){
-        if(n%2==0){
-            System.out.println(n+" is an even number.");
-        } else{
-            System.out.println(n+" is not an even number.");
+    public static void checkEven(int n) {
+        if (n % 2 == 0) {
+            System.out.println(n + " is an even number.");
+        } else {
+            System.out.println(n + " is not an even number.");
         }
         return;
     }
@@ -20,7 +21,7 @@ public class ToCheckEvenOrNot {
         n = sc.nextInt();
 
         checkEven(n);
-
+        sc.close();
     }
 
 }
